@@ -24,4 +24,9 @@ export class InventoryPage {
   async openCart() {
     await this.cartLink.click();
   }
+    // Tugas 1: "Sauce Labs Backpack" -> "remove-sauce-labs-backpack"
+  async removeFromCart(productName) {
+    const slug = productName.replace(/\s+/g, '-').toLowerCase();
+    await this.page.getByTestId(`remove-${slug}`).click();
+  }
 }
