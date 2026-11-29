@@ -1,6 +1,6 @@
 # pw-saucedemo
 
-![Playwright Tests](https://github.com/<username>/pw-saucedemo-<NIM>/actions/workflows/playwright.yml/badge.svg)
+![Playwright Tests](https://github.com/Zchairi-GIT/pw-saucedemo/actions/workflows/playwright.yml/badge.svg)
 
 Test E2E aplikasi [Swag Labs](https://www.saucedemo.com) dengan Playwright (JavaScript),
 Page Object Model, custom fixture, data-driven test, dan CI GitHub Actions (Chromium, Firefox, WebKit).
